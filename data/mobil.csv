@@ -1,0 +1,13 @@
+plat,nama,tipe,tarif,biaya,status
+BE 1021 AB,Toyota Agya,City Car,250000,90000,Tersedia
+BE 1135 CD,Honda Brio,City Car,275000,100000,Tersedia
+BE 2210 EF,Toyota Avanza,MPV,350000,130000,Tersedia
+BE 2318 GH,Daihatsu Xenia,MPV,330000,120000,Tersedia
+BE 2456 IJ,Mitsubishi Xpander,MPV,400000,150000,Tersedia
+BE 2589 KL,Suzuki Ertiga,MPV,360000,135000,Tersedia
+BE 3107 MN,Toyota Innova Reborn,MPV,550000,220000,Tersedia
+BE 4021 OP,Toyota Fortuner,SUV,900000,380000,Tersedia
+BE 4133 QR,Honda CR-V,SUV,850000,350000,Servis
+BE 5012 ST,Toyota Camry,Sedan,1000000,420000,Tersedia
+BE 6001 UV,Toyota Hiace Commuter,Minibus,950000,400000,Tersedia
+BE 6044 WX,Isuzu Elf Long,Minibus,1100000,480000,Tersedia
